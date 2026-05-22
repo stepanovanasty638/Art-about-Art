@@ -1,0 +1,40 @@
+.photo {
+   padding: 50px 0 50px 0;
+   text-align: center;
+}
+
+.photo-title {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 40px 0 0 0;
+    color: rgb(72, 95, 69);
+    transition: transform 0.3s ease;
+}
+
+.photo-title:hover {
+    transform: scale(1.1);
+    color: #ad4617;
+}
+
+.photo-1 {
+    width: min(100%, 950px);
+    height: min(100%, 650px);
+    object-fit: contain;
+    transition: transform 0.7s ease;
+}
+
+.photo-1:hover {
+    transform: scale(1.1);
+
+}
+
+.photo-subtitle {
+    font-size: 20px;
+}
+
+@media (max-width: 480px) {
+    .photo-title,
+    .photo-subtitle {
+      font-size: 14px;  
+    }
+}

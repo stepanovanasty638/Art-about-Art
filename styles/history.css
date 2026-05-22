@@ -1,0 +1,22 @@
+.history {
+    background-color: rgb(211, 235, 227);
+    padding: 60px 30px 100px 30px;
+    text-align:center;
+}
+.histoty-title {
+    font-size: 34 px;
+    font-weight: 700;
+    color: rgb(59, 82, 62);
+}
+.history-text {
+    font-size: 24 px;
+    font-weight: 400;
+     text-align: justify;
+}
+
+@media (max-width: 480px) {
+    .histoty-title,
+    .histoty-text {
+      font-size: 14px;  
+    }
+}

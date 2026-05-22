@@ -1,0 +1,51 @@
+.contacts {
+    padding: 55px 20px 53px ;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+
+}
+
+.contacts-title {
+    font-size: 34px;
+    font-weight: 700;
+
+}
+
+.contacts-button {
+    width: 210px;
+    height: 34px;
+    background-color: rgb(77, 92, 74);
+    font-size: 24px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    border: none;
+    border-radius:  21px;
+    margin: 75px auto 30px;
+}
+
+.contacts-button:hover {
+    opacity: .6;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.iconF {
+    width: 65px;
+    height: 65px;
+
+}
+
+.iconF:hover {
+   fill: rgb(77, 92, 74);
+}
+
+.contacts-info {
+
+}

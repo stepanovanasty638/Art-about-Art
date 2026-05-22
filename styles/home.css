@@ -1,0 +1,53 @@
+.home {
+    text-align: center;
+    padding: 0 0 5px 0;
+}
+
+.home-title {
+    color: rgb(77, 92, 74); 
+}
+
+.home-title:hover {
+   color: brown;
+}
+
+.home-description {
+    font-weight: 600;
+}
+
+.slider {
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.slide-track {
+    display: flex;
+    width: max-content;
+    animation: scroll 15s linear infinite;
+    gap: 20px;
+}
+
+.slide-track img {
+    width: 400px;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width:480px) {
+    .home {
+        text-align: left;
+    }
+    
+}

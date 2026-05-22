@@ -1,0 +1,30 @@
+.about {
+    background-color: rgb(211, 235, 227);
+    padding: 60px 30px 100px 30px;
+    text-align:center;
+}
+
+.about-title {
+    font-size: 34 px;
+    font-weight: 700;
+    color: brown;
+}
+
+.about-title:hover {
+    color: rgb(88, 112, 104);
+}   
+
+.subtitle {
+    font-size: 24 px;
+    font-weight: 400;
+
+}
+.about-1 {
+    text-align: justify;
+}
+@media (max-width: 480px) {
+    .about-title,
+    .subtitle {
+      font-size: 14px;  
+    }
+}
